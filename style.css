@@ -147,6 +147,10 @@ footer {
     font-size: 16px;
 }
 
+.tablo-kapsayici {
+    overflow-x: auto;
+}
+
 table {
     width: 100%;
     border-collapse: collapse;
@@ -202,4 +206,43 @@ input, select, textarea {
 .toplam-tutar {
     margin-top: 15px;
     font-size: 18px;
+}
+
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        text-align: center;
+        padding: 15px;
+        gap: 12px;
+    }
+
+    nav ul {
+        flex-direction: column;
+        gap: 8px;
+        width: 100%;
+    }
+
+    nav ul li a {
+        display: block;
+        background-color: #4e342e;
+        padding: 10px;
+        border-radius: 4px;
+    }
+
+    main {
+        padding: 15px 10px;
+    }
+
+    .bilgi-kapsayici {
+        flex-direction: column;
+    }
+
+    .urun-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .buton {
+        width: 100%;
+        text-align: center;
+    }
 }
