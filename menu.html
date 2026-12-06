@@ -21,7 +21,18 @@
     </header>
 
     <main>
-        <section>
+        <section class="filtre-alani">
+            <h2>Menüde Ara ve Filtrele</h2>
+            <div class="filtre-butonlari">
+                <button type="button" class="filtre-btn aktif" data-kategori="tumu">Tümü</button>
+                <button type="button" class="filtre-btn" data-kategori="sicak">Sıcak İçecekler</button>
+                <button type="button" class="filtre-btn" data-kategori="soguk">Soğuk İçecekler</button>
+                <button type="button" class="filtre-btn" data-kategori="tatli">Tatlılar</button>
+            </div>
+            <input type="text" id="urun-arama" placeholder="Ürün adı veya içerik ara (Örn: Latte, Cheesecake)...">
+        </section>
+
+        <section class="kategori-bolumu" data-kategori="sicak">
             <h2>Sıcak İçecekler</h2>
             <div class="urun-grid">
                 <article class="urun-karti">
@@ -47,7 +58,7 @@
             </div>
         </section>
 
-        <section>
+        <section class="kategori-bolumu" data-kategori="soguk">
             <h2>Soğuk İçecekler</h2>
             <div class="urun-grid">
                 <article class="urun-karti">
@@ -68,7 +79,7 @@
             </div>
         </section>
 
-        <section>
+        <section class="kategori-bolumu" data-kategori="tatli">
             <h2>Tatlılar</h2>
             <div class="urun-grid">
                 <article class="urun-karti">
@@ -134,5 +145,7 @@
     <footer>
         <p>2026 - Kampüs Kafe QR Menü Projesi (BLM2537)</p>
     </footer>
+
+    <script src="app.js"></script>
 </body>
 </html>

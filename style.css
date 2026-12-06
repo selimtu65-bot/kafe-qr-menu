@@ -246,3 +246,26 @@ input, select, textarea {
         text-align: center;
     }
 }
+.filtre-butonlari {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.filtre-btn {
+    background-color: #efebe9;
+    color: #3e2723;
+    border: 1px solid #bcaaa4;
+    padding: 8px 16px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.filtre-btn:hover,
+.filtre-btn.aktif {
+    background-color: #5d4037;
+    color: #ffffff;
+    border-color: #3e2723;
+}
